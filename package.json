@@ -1,0 +1,31 @@
+{
+  "name": "heri",
+  "version": "1.0.0",
+  "description": "* [Introduction](#introduction) * [Usage](#usage) * [Development](#development) * [License](#license)",
+  "homepage": "https://github.com/rijkerd/heri#readme",
+  "bugs": {
+    "url": "https://github.com/rijkerd/heri/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rijkerd/heri.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev":"nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
